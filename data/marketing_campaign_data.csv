@@ -1,0 +1,261 @@
+Date,Marketing_Channel,Campaign_Name,Ad_Spend_PHP,Impressions,Clicks,Conversions,Revenue_PHP,Customer_Segment,Product_Category,Geographic_Location
+2026-06-11,Facebook Ads,FB - Retargeting Cart Abandoners,1615.25,8914,135,5,1988.85,New Customer,Rice Meals,Metro Manila
+2026-01-26,Influencer Marketing,Influencer - Food Vlogger Bundle,5485.29,49324,981,22,7703.3,New Customer,Beverages,Metro Manila
+2026-05-21,Facebook Ads,FB - New Customer Promo,1292.15,13067,383,18,5153.22,New Customer,Snacks & Merienda,Iloilo City
+2026-06-08,Google Ads,Google Display - Remarketing,3447.36,18898,747,52,22594.52,New Customer,Beverages,Iloilo City
+2026-01-22,Google Ads,Google Search - Generic Food Terms,2949.63,20869,950,43,14832.42,New Customer,Desserts,Cebu City
+2026-01-22,Email Marketing,Email - Loyalty Rewards,196.61,968,95,8,3030.32,New Customer,Beverages,Cebu City
+2026-01-26,Facebook Ads,FB - Weekend Flash Sale,1651.72,14059,270,13,5576.74,New Customer,Combo Meals,Metro Manila
+2026-01-26,Influencer Marketing,Influencer - Food Vlogger Bundle,2708.21,19664,249,8,3526.64,New Customer,Snacks & Merienda,Metro Manila
+2026-03-15,Email Marketing,Email - Win-back Campaign,316.96,1488,191,14,4955.58,Returning Customer,Combo Meals,Cebu City
+2026-02-21,Facebook Ads,FB - New Customer Promo,2472.0,26559,904,24,7986.48,Returning Customer,Snacks & Merienda,Metro Manila
+2026-06-21,Email Marketing,Email - Loyalty Rewards,482.82,3340,438,29,8189.31,Returning Customer,Snacks & Merienda,Iloilo City
+2026-02-03,Facebook Ads,FB - Weekend Flash Sale,2726.57,24165,524,24,7048.8,New Customer,Combo Meals,Cebu City
+2026-01-22,Influencer Marketing,Influencer - Micro-Influencer Push,5924.6,38205,920,15,7120.05,New Customer,Beverages,Metro Manila
+2026-05-20,Email Marketing,Email - Loyalty Rewards,482.69,3959,409,37,12771.29,Returning Customer,Beverages,Metro Manila
+2026-02-26,Google Ads,Google Search - Brand Terms,2212.95,21462,944,43,18251.35,New Customer,Combo Meals,Cebu City
+2026-05-17,Google Ads,Google Search - Brand Terms,1672.72,7675,412,21,8374.8,New Customer,Desserts,Metro Manila
+2026-01-02,Email Marketing,Email - Win-back Campaign,288.72,1402,190,17,6865.11,New Customer,Snacks & Merienda,Cebu City
+2026-01-01,Facebook Ads,FB - New Customer Promo,2802.19,24519,436,10,4059.1,Returning Customer,Desserts,Metro Manila
+2026-01-28,TikTok Ads,TikTok - Viral Combo Meal,1120.03,8181,262,7,2550.73,New Customer,Rice Meals,Cavite
+2026-03-17,Google Ads,Google Display - Remarketing,2236.16,12745,451,21,8859.9,New Customer,Snacks & Merienda,Metro Manila
+2026-06-13,Google Ads,Google Search - Generic Food Terms,1240.75,5771,324,15,7080.9,New Customer,Desserts,Metro Manila
+2026-02-16,Facebook Ads,FB - Retargeting Cart Abandoners,2450.44,13062,314,14,5290.04,Returning Customer,Combo Meals,Metro Manila
+2026-03-27,Google Ads,Google Search - Brand Terms,2760.81,12557,561,26,10600.72,New Customer,Desserts,Davao City
+2026-05-08,Influencer Marketing,Influencer - Food Vlogger Bundle,5765.94,26508,571,16,6787.84,New Customer,Combo Meals,Metro Manila
+2026-04-21,TikTok Ads,TikTok - Viral Combo Meal,2024.07,22684,507,11,2920.06,Returning Customer,Desserts,Iloilo City
+2026-01-09,TikTok Ads,TikTok - Viral Combo Meal,2638.34,13891,376,8,2695.04,Returning Customer,Combo Meals,Metro Manila
+2026-04-28,Facebook Ads,FB - Retargeting Cart Abandoners,3272.78,37530,778,22,6547.42,Returning Customer,Snacks & Merienda,Cebu City
+2026-01-17,Google Ads,Google Search - Brand Terms,2826.91,27879,1474,98,44661.54,Returning Customer,Rice Meals,Cebu City
+2026-02-25,Facebook Ads,FB - Weekend Flash Sale,3206.85,19345,568,19,8002.8,Returning Customer,Snacks & Merienda,Davao City
+2026-04-08,Google Ads,Google Search - Brand Terms,2185.79,13335,403,22,7529.5,New Customer,Beverages,Metro Manila
+2026-03-27,Email Marketing,Email - Win-back Campaign,370.21,2699,395,20,6385.6,New Customer,Snacks & Merienda,Iloilo City
+2026-05-21,Influencer Marketing,Influencer - Micro-Influencer Push,2931.35,31175,466,11,4648.71,New Customer,Desserts,Cavite
+2026-01-20,Google Ads,Google Search - Brand Terms,1190.58,8923,534,35,17297.7,Loyalty Member,Rice Meals,Cebu City
+2026-03-14,TikTok Ads,TikTok - Student Discount,986.41,10014,335,9,2744.46,Loyalty Member,Snacks & Merienda,Metro Manila
+2026-01-01,Google Ads,Google Search - Generic Food Terms,1335.6,10209,608,48,16698.72,New Customer,Desserts,Iloilo City
+2026-05-26,Google Ads,Google Display - Remarketing,3422.05,25005,1090,81,26861.22,New Customer,Combo Meals,Metro Manila
+2026-03-13,Google Ads,Google Search - Brand Terms,2366.03,18920,674,50,20718.0,New Customer,Combo Meals,Metro Manila
+2026-03-14,Facebook Ads,FB - Retargeting Cart Abandoners,2672.92,22209,752,33,12326.16,New Customer,Beverages,Metro Manila
+2026-06-22,Facebook Ads,FB - Retargeting Cart Abandoners,1057.54,4863,119,5,1405.8,New Customer,Combo Meals,Davao City
+2026-06-19,Google Ads,Google Search - Brand Terms,1219.09,8750,446,29,9049.45,Loyalty Member,Combo Meals,Metro Manila
+2026-01-19,Facebook Ads,FB - New Customer Promo,1551.11,7690,232,5,1759.2,New Customer,Snacks & Merienda,Cavite
+2026-02-28,Google Ads,Google Search - Brand Terms,3641.97,22677,1004,87,31295.64,New Customer,Combo Meals,Cebu City
+2026-04-28,Google Ads,Google Search - Brand Terms,3226.12,22868,1001,43,15592.23,New Customer,Combo Meals,Davao City
+2026-01-16,Google Ads,Google Display - Remarketing,1642.71,16673,968,66,26038.98,Returning Customer,Combo Meals,Metro Manila
+2026-04-15,TikTok Ads,TikTok - Viral Combo Meal,1752.95,10599,308,8,2255.92,Returning Customer,Desserts,Metro Manila
+2026-06-05,Email Marketing,Email - Win-back Campaign,154.11,1021,108,8,2933.44,Returning Customer,Combo Meals,Cebu City
+2026-03-22,TikTok Ads,TikTok - Viral Combo Meal,1470.77,18127,754,19,7139.82,Loyalty Member,Combo Meals,Davao City
+2026-06-05,Google Ads,Google Search - Generic Food Terms,3183.57,28635,862,35,12588.45,Returning Customer,Desserts,Metro Manila
+2026-02-17,TikTok Ads,TikTok - Viral Combo Meal,2724.04,23122,929,19,5649.84,New Customer,Desserts,Metro Manila
+2026-02-23,Email Marketing,Email - Win-back Campaign,574.84,3395,450,24,6287.04,New Customer,Combo Meals,Metro Manila
+2026-01-03,Email Marketing,Email - Loyalty Rewards,391.94,2598,231,15,4065.15,New Customer,Beverages,Metro Manila
+2026-04-24,Influencer Marketing,Influencer - Micro-Influencer Push,5026.72,50940,778,16,6651.2,,Combo Meals,Cavite
+2026-05-27,Google Ads,Google Display - Remarketing,3771.79,43977,2458,108,52888.68,Returning Customer,Beverages,Cebu City
+2026-04-09,Facebook Ads,FB - Retargeting Cart Abandoners,2697.29,21883,476,9,3850.92,Returning Customer,Combo Meals,Metro Manila
+2026-04-04,Influencer Marketing,Influencer - Food Vlogger Bundle,2191.0,15788,345,8,2559.6,Loyalty Member,Desserts,Cebu City
+2026-05-23,Facebook Ads,FB - Retargeting Cart Abandoners,1950.51,11046,243,5,2139.55,New Customer,Combo Meals,Metro Manila
+2026-05-25,TikTok Ads,TikTok - Student Discount,1809.69,9254,329,7,1684.13,New Customer,Beverages,Davao City
+2026-06-22,Google Ads,Google Search - Generic Food Terms,2257.72,12057,681,27,9212.94,New Customer,Rice Meals,Metro Manila
+2026-06-19,Facebook Ads,FB - New Customer Promo,2427.51,11560,250,8,3112.16,Returning Customer,Snacks & Merienda,Iloilo City
+2026-05-11,Facebook Ads,FB - New Customer Promo,3320.1,21820,758,27,8722.62,Returning Customer,Snacks & Merienda,Metro Manila
+2026-02-13,Google Ads,Google Search - Generic Food Terms,1834.77,8607,367,30,11821.8,Returning Customer,Rice Meals,Cavite
+2026-02-02,Influencer Marketing,Influencer - Food Vlogger Bundle,4438.52,24173,585,11,3717.78,Returning Customer,Snacks & Merienda,Metro Manila
+2026-01-09,Facebook Ads,FB - Weekend Flash Sale,3471.71,20469,535,21,8888.88,Returning Customer,Snacks & Merienda,Davao City
+2026-04-09,Facebook Ads,FB - Weekend Flash Sale,1382.04,9108,199,4,1581.2,Returning Customer,Desserts,Cebu City
+2026-06-28,TikTok Ads,TikTok - Viral Combo Meal,1416.37,9138,372,4,1121.4,Returning Customer,Rice Meals,Iloilo City
+2026-06-19,Facebook Ads,FB - Retargeting Cart Abandoners,2620.88,24484,666,26,9072.18,New Customer,Beverages,Metro Manila
+2026-03-08,Facebook Ads,FB - Weekend Flash Sale,3479.09,16741,405,9,3793.14,New Customer,Beverages,Cebu City
+2026-05-10,TikTok Ads,TikTok - Viral Combo Meal,1694.21,18294,545,10,2585.2,Returning Customer,Rice Meals,Metro Manila
+2026-06-08,Facebook Ads,FB - Weekend Flash Sale,3384.87,23034,555,27,9275.04,Returning Customer,Combo Meals,Davao City
+2026-01-03,Influencer Marketing,Influencer - Micro-Influencer Push,5795.5,27741,536,15,4836.45,Loyalty Member,Desserts,Metro Manila
+2026-05-28,TikTok Ads,TikTok - Viral Combo Meal,2585.08,13332,577,14,3505.18,New Customer,Desserts,Metro Manila
+2026-03-07,Influencer Marketing,Influencer - Food Vlogger Bundle,2274.44,12154,159,3,1369.65,New Customer,Snacks & Merienda,Davao City
+2026-02-03,Google Ads,Google Search - Generic Food Terms,2928.25,29578,1297,55,20670.1,New Customer,Beverages,Metro Manila
+2026-05-25,Google Ads,Google Search - Brand Terms,2228.3,13884,468,26,8185.58,New Customer,Desserts,
+2026-06-07,TikTok Ads,TikTok - Student Discount,2716.57,28173,1267,24,6211.44,Returning Customer,Snacks & Merienda,Metro Manila
+2026-04-02,Email Marketing,Email - Loyalty Rewards,334.89,1917,185,13,3972.67,Returning Customer,Combo Meals,Metro Manila
+2026-06-13,Google Ads,Google Search - Generic Food Terms,3470.08,30266,1222,65,31686.2,Returning Customer,Rice Meals,Metro Manila
+2026-02-18,Email Marketing,Email - Loyalty Rewards,577.89,3271,305,26,7910.24,Returning Customer,Desserts,Cebu City
+2026-04-05,Email Marketing,Email - Win-back Campaign,167.24,802,90,8,3051.28,New Customer,Desserts,Metro Manila
+2026-04-03,TikTok Ads,TikTok - Student Discount,1882.03,18858,542,15,4976.4,New Customer,Desserts,Davao City
+2026-02-14,TikTok Ads,TikTok - Viral Combo Meal,2409.13,25419,1118,25,8814.75,Returning Customer,Combo Meals,Metro Manila
+2026-02-26,TikTok Ads,TikTok - Viral Combo Meal,2764.46,14582,418,7,1955.03,Returning Customer,Beverages,Metro Manila
+2026-01-19,TikTok Ads,TikTok - Student Discount,1141.67,6994,248,4,1253.56,Returning Customer,Beverages,Metro Manila
+2026-06-04,Email Marketing,Email - Loyalty Rewards,511.27,2822,376,24,7020.0,New Customer,Rice Meals,Cebu City
+2026-01-04,Google Ads,Google Search - Brand Terms,3045.13,19623,745,53,17082.43,New Customer,Combo Meals,Metro Manila
+2026-05-01,Facebook Ads,FB - Weekend Flash Sale,2786.32,18592,422,15,4867.5,New Customer,Combo Meals,Metro Manila
+2026-04-24,Facebook Ads,FB - New Customer Promo,1806.15,18389,297,14,5256.86,Returning Customer,Combo Meals,Metro Manila
+2026-02-23,Facebook Ads,FB - Weekend Flash Sale,1377.67,9977,215,7,2034.13,Returning Customer,Combo Meals,Iloilo City
+2026-05-26,Email Marketing,Email - Loyalty Rewards,363.18,2522,308,23,7186.81,Returning Customer,Snacks & Merienda,Metro Manila
+2026-03-12,Influencer Marketing,Influencer - Food Vlogger Bundle,5159.94,45538,676,12,3713.16,Returning Customer,Desserts,Metro Manila
+2026-05-11,TikTok Ads,TikTok - Viral Combo Meal,1131.82,11649,363,4,912.4,Loyalty Member,Desserts,Metro Manila
+2026-03-19,Facebook Ads,FB - New Customer Promo,1976.89,10190,350,11,3843.62,New Customer,Rice Meals,Iloilo City
+2026-04-02,Facebook Ads,FB - Weekend Flash Sale,1220.07,6572,105,2,710.66,New Customer,Desserts,Metro Manila
+2026-02-24,Email Marketing,Email - Loyalty Rewards,397.67,3076,343,22,6531.58,Returning Customer,Beverages,Metro Manila
+2026-01-08,Facebook Ads,FB - Retargeting Cart Abandoners,2887.28,13248,425,19,6547.78,New Customer,Beverages,Metro Manila
+2026-06-01,Email Marketing,Email - Win-back Campaign,152.98,972,78,5,1519.8,Loyalty Member,Rice Meals,Cebu City
+2026-04-21,Influencer Marketing,Influencer - Food Vlogger Bundle,4061.5,35667,433,10,4106.7,New Customer,Combo Meals,Metro Manila
+2026-06-15,Facebook Ads,FB - New Customer Promo,1536.66,7952,171,7,2731.47,Returning Customer,Rice Meals,Davao City
+2026-04-17,Email Marketing,Email - Win-back Campaign,216.31,1531,223,13,4318.34,New Customer,Rice Meals,Metro Manila
+2026-05-28,Facebook Ads,FB - New Customer Promo,2908.27,14453,312,7,2397.92,Loyalty Member,Combo Meals,Iloilo City
+2026-05-14,Facebook Ads,FB - Retargeting Cart Abandoners,2426.62,12436,322,9,2642.49,Returning Customer,Beverages,Metro Manila
+2026-01-27,Email Marketing,Email - Loyalty Rewards,394.45,3223,479,43,14819.09,Returning Customer,Desserts,Metro Manila
+2026-06-26,Facebook Ads,FB - Weekend Flash Sale,2593.05,23450,467,19,8140.17,New Customer,Combo Meals,Cebu City
+2026-01-24,Google Ads,Google Search - Brand Terms,3627.56,31038,1397,68,32812.04,Loyalty Member,Beverages,Davao City
+2026-01-08,Facebook Ads,FB - Weekend Flash Sale,3492.78,35150,874,37,15776.43,New Customer,Snacks & Merienda,Davao City
+2026-05-25,Google Ads,Google Search - Generic Food Terms,3898.79,27736,1589,67,21763.61,New Customer,Snacks & Merienda,Metro Manila
+2026-03-03,Influencer Marketing,Influencer - Micro-Influencer Push,3288.45,32634,388,10,4053.7,Returning Customer,Combo Meals,Cavite
+2026-03-20,Influencer Marketing,Influencer - Food Vlogger Bundle,2011.34,10047,122,2,690.24,New Customer,Rice Meals,Metro Manila
+2026-03-19,Google Ads,Google Display - Remarketing,1429.35,9887,371,19,5735.72,Returning Customer,Beverages,Cebu City
+2026-03-17,Facebook Ads,FB - Retargeting Cart Abandoners,1776.8,9557,262,11,3460.6,Returning Customer,Beverages,Metro Manila
+2026-06-02,Facebook Ads,FB - New Customer Promo,3492.36,25758,641,30,13306.8,Loyalty Member,Rice Meals,Metro Manila
+2026-05-26,Facebook Ads,FB - Retargeting Cart Abandoners,3359.34,37117,1030,31,12901.89,Returning Customer,Rice Meals,
+2026-01-13,Facebook Ads,FB - Retargeting Cart Abandoners,1012.76,8366,230,10,3414.8,New Customer,Rice Meals,Metro Manila
+2026-06-13,Email Marketing,Email - Loyalty Rewards,406.41,3552,421,40,12560.4,Returning Customer,Combo Meals,Cavite
+2026-05-06,Influencer Marketing,Influencer - Micro-Influencer Push,3627.63,17200,398,9,3023.1,Loyalty Member,Beverages,Metro Manila
+2026-03-04,Facebook Ads,FB - Retargeting Cart Abandoners,3419.5,25035,633,31,12145.8,Returning Customer,Combo Meals,Metro Manila
+2026-05-11,TikTok Ads,TikTok - Student Discount,1827.23,13928,328,7,1989.54,New Customer,Rice Meals,Metro Manila
+2026-05-26,Google Ads,Google Search - Brand Terms,3949.04,40227,2273,98,37203.74,Returning Customer,Combo Meals,Cebu City
+2026-06-10,TikTok Ads,TikTok - Viral Combo Meal,1428.21,7694,244,6,1608.72,Returning Customer,Combo Meals,Iloilo City
+2026-04-08,Facebook Ads,FB - Retargeting Cart Abandoners,3087.64,23932,625,14,4583.04,New Customer,Combo Meals,Davao City
+2026-05-05,Email Marketing,Email - Win-back Campaign,519.75,4562,547,46,13364.38,New Customer,Combo Meals,Metro Manila
+2026-04-12,Google Ads,Google Display - Remarketing,3495.09,38516,2154,178,75294.0,Returning Customer,Combo Meals,Cebu City
+2026-05-01,Facebook Ads,FB - Weekend Flash Sale,2786.32,18592,422,15,4867.5,New Customer,Combo Meals,Metro Manila
+2026-06-18,TikTok Ads,TikTok - Viral Combo Meal,1690.37,7821,340,7,2420.11,New Customer,Combo Meals,Metro Manila
+2026-04-17,Influencer Marketing,Influencer - Micro-Influencer Push,5898.62,65924,1179,29,13859.1,Returning Customer,Combo Meals,Iloilo City
+2026-02-24,Google Ads,Google Search - Brand Terms,2638.4,16043,587,29,11227.93,New Customer,Beverages,Cebu City
+2026-01-21,Facebook Ads,FB - Weekend Flash Sale,2038.9,17414,347,12,3896.04,Returning Customer,Desserts,Metro Manila
+2026-04-03, tiktok ads ,TikTok - Student Discount,1281.08,9651,384,10,3272.2,Returning Customer,Desserts,Metro Manila
+2026-03-21,TikTok Ads,TikTok - Student Discount,2021.95,16405,508,10,3371.8,New Customer,Beverages,Metro Manila
+2026-01-26,Influencer Marketing,Influencer - Food Vlogger Bundle,4805.11,35978,380,9,3023.28,Loyalty Member,Beverages,Metro Manila
+2026-05-12,Facebook Ads,FB - Weekend Flash Sale,1804.44,9658,255,9,3129.03,Returning Customer,Snacks & Merienda,Cavite
+2026-02-12,Google Ads,Google Search - Generic Food Terms,1672.67,18666,1096,46,14085.66,New Customer,Rice Meals,Cebu City
+2026-05-20,Facebook Ads,FB - Weekend Flash Sale,1571.06,7542,187,4,1699.92,New Customer,Combo Meals,Cavite
+2026-05-22,Email Marketing,Email - Win-back Campaign,497.4,2749,343,29,10370.69,New Customer,Snacks & Merienda,Metro Manila
+2026-04-22,Facebook Ads,FB - New Customer Promo,1488.2,6970,200,6,1773.06,New Customer,Combo Meals,Metro Manila
+2026-06-22,Google Ads,Google Display - Remarketing,2563.75,18591,711,48,20079.84,Returning Customer,Snacks & Merienda,Cebu City
+2026-01-17,Google Ads,Google Search - Generic Food Terms,3617.3,25979,944,63,28097.37,New Customer,Beverages,Metro Manila
+2026-04-08,Email Marketing,Email - Loyalty Rewards,289.26,1497,168,15,4782.75,Loyalty Member,Combo Meals,Metro Manila
+2026-05-13,Facebook Ads,FB - New Customer Promo,1715.4,16159,466,14,5817.56,New Customer,Rice Meals,Davao City
+2026-02-16,Facebook Ads,FB - Weekend Flash Sale,2015.19,10878,345,9,3709.8,New Customer,Snacks & Merienda,Metro Manila
+2026-03-03,Influencer Marketing,Influencer - Food Vlogger Bundle,4651.07,27385,519,8,3532.96,,Snacks & Merienda,Davao City
+2026-06-08,Google Ads,Google Display - Remarketing,3221.62,23633,875,44,20801.0,New Customer,Desserts,Cavite
+2026-04-28,Google Ads,Google Search - Generic Food Terms,1317.59,9344,392,17,8059.7,Returning Customer,Snacks & Merienda,Metro Manila
+2026-02-10,Facebook Ads,FB - New Customer Promo,1896.4,9640,203,5,2067.9,Returning Customer,Beverages,Metro Manila
+2026-04-10,Google Ads,Google Search - Generic Food Terms,1345.52,16226,644,51,21605.13,Returning Customer,Beverages,
+2026-04-01,Influencer Marketing,Influencer - Food Vlogger Bundle,3023.7,15356,279,8,3160.0,New Customer,Beverages,Metro Manila
+2026-04-16,Google Ads,Google Display - Remarketing,2326.62,19009,726,31,12445.57,New Customer,Combo Meals,Metro Manila
+2026-01-23,TikTok Ads,TikTok - Student Discount,1291.2,11018,256,5,1465.8,Loyalty Member,Rice Meals,Metro Manila
+2026-03-05,Facebook Ads,FB - Weekend Flash Sale,3132.87,26398,813,26,11409.32,Returning Customer,Rice Meals,Metro Manila
+2026-03-02,Google Ads,Google Search - Generic Food Terms,2852.38,25271,1276,69,23839.5,New Customer,Rice Meals,Davao City
+2026-02-03,Email Marketing,Email - Loyalty Rewards,282.41,2067,200,16,5104.64,Returning Customer,Beverages,Metro Manila
+2026-03-24,Google Ads,Google Search - Brand Terms,2418.93,11636,482,43,19714.64,Returning Customer,Snacks & Merienda,Metro Manila
+2026-06-04,Google Ads,Google Search - Brand Terms,3040.89,16859,753,63,24513.3,New Customer,Snacks & Merienda,Cebu City
+2026-05-02,Influencer Marketing,Influencer - Micro-Influencer Push,5631.75,60867,1132,29,12474.64,Loyalty Member,Snacks & Merienda,Metro Manila
+2026-04-15,TikTok Ads,TikTok - Viral Combo Meal,827.7,4020,114,2,601.46,New Customer,Snacks & Merienda,Davao City
+2026-04-15,Facebook Ads,FB - New Customer Promo,2164.99,15439,476,11,4304.3,Loyalty Member,Desserts,Davao City
+2026-06-06,Facebook Ads,FB - Retargeting Cart Abandoners,1894.62,12601,414,17,5658.79,New Customer,Beverages,Metro Manila
+2026-06-19,Influencer Marketing,Influencer - Micro-Influencer Push,4632.44,44072,1002,15,5059.35,New Customer,Combo Meals,Iloilo City
+2026-05-12,Facebook Ads,FB - Weekend Flash Sale,1804.44,9658,255,9,3129.03,Returning Customer,Snacks & Merienda,Cavite
+2026-02-11,Facebook Ads,FB - New Customer Promo,1886.48,15540,272,8,3518.88,Returning Customer,Snacks & Merienda,Cebu City
+2026-02-06,Influencer Marketing,Influencer - Micro-Influencer Push,2010.7,14053,265,5,1708.35,Returning Customer,Combo Meals,Metro Manila
+2026-03-16,Influencer Marketing,Influencer - Micro-Influencer Push,3793.1,29024,548,13,4418.44,Returning Customer,Desserts,Metro Manila
+2026-02-23,Facebook Ads,FB - Retargeting Cart Abandoners,2198.49,25261,504,22,7867.2,Returning Customer,Desserts,Cavite
+2026-04-25,Email Marketing,Email - Loyalty Rewards,428.11,2616,237,13,4821.18,Returning Customer,Snacks & Merienda,Davao City
+2026-02-05,Influencer Marketing,Influencer - Micro-Influencer Push,5633.65,28783,318,5,1776.85,Returning Customer,Desserts,Iloilo City
+2026-05-20,TikTok Ads,TikTok - Student Discount,2541.15,14808,470,9,3199.95,New Customer,Beverages,Davao City
+2026-05-22,Google Ads,Google Search - Brand Terms,2042.28,22923,1060,89,41854.03,Returning Customer,Snacks & Merienda,Davao City
+2026-05-25,Google Ads,Google Display - Remarketing,2716.41,16311,504,42,17183.04,Returning Customer,Beverages,Metro Manila
+2026-04-02,Influencer Marketing,Influencer - Micro-Influencer Push,4542.68,20900,288,4,1767.72,New Customer,Rice Meals,Davao City
+2026-06-26,TikTok Ads,TikTok - Student Discount,2275.73,12545,426,8,2872.96,New Customer,Rice Meals,Metro Manila
+2026-05-26,Influencer Marketing,Influencer - Food Vlogger Bundle,2585.9,30107,732,12,5595.84,Returning Customer,Combo Meals,Metro Manila
+2026-03-18,Email Marketing,Email - Loyalty Rewards,205.61,1562,206,13,4172.48,Returning Customer,Beverages,Metro Manila
+2026-03-14,Facebook Ads,FB - New Customer Promo,2783.24,16917,262,7,2762.41,Loyalty Member,Desserts,Cavite
+2026-05-26,Influencer Marketing,Influencer - Food Vlogger Bundle,4886.66,40623,755,19,8763.56,New Customer,Beverages,Cavite
+2026-04-28,Email Marketing,Email - Win-back Campaign,317.05,1504,195,14,3919.3,New Customer,Snacks & Merienda,Metro Manila
+2026-03-25,Facebook Ads,FB - New Customer Promo,2615.16,22212,351,14,5039.86,Returning Customer,Beverages,Metro Manila
+2026-03-15,Google Ads,Google Display - Remarketing,1499.09,12295,379,21,6535.62,New Customer,Combo Meals,Metro Manila
+2026-06-09,Influencer Marketing,Influencer - Food Vlogger Bundle,5179.75,56881,1387,33,11344.74,Returning Customer,Beverages,Cebu City
+2026-05-23,Email Marketing,Email - Win-back Campaign,241.75,1608,197,14,5540.36,Returning Customer,Snacks & Merienda,Cebu City
+2026-01-02,Email Marketing,Email - Win-back Campaign,151.6,806,100,6,2271.6,Returning Customer,Combo Meals,Cebu City
+2026-06-01,Influencer Marketing,Influencer - Food Vlogger Bundle,4811.38,52539,1191,33,11867.79,Loyalty Member,Rice Meals,Iloilo City
+2026-03-04,Email Marketing,Email - Win-back Campaign,591.42,4499,643,52,14023.88,New Customer,Rice Meals,Iloilo City
+2026-02-08,Facebook Ads,FB - Retargeting Cart Abandoners,1198.44,6798,223,10,4305.3,Returning Customer,Snacks & Merienda,
+2026-04-10,Email Marketing,Email - Loyalty Rewards,500.16,3325,363,21,6130.95,Returning Customer,Beverages,Metro Manila
+2026-06-14,Google Ads,Google Search - Brand Terms,1539.94,15561,766,58,28580.08,New Customer,Combo Meals,Metro Manila
+2026-06-15,Google Ads,Google Search - Brand Terms,2691.73,17011,853,47,14304.45,New Customer,Rice Meals,Davao City
+2026-04-13,Email Marketing,Email - Win-back Campaign,375.9,3326,497,34,8993.34,Loyalty Member,Beverages,Davao City
+2026-05-23,Google Ads,Google Search - Generic Food Terms,1676.41,7883,359,19,5999.63,New Customer,Desserts,Metro Manila
+2026-02-24,Google Ads,Google Display - Remarketing,3155.07,16703,583,32,13303.68,Loyalty Member,Desserts,Cebu City
+2026-02-13,Google Ads,Google Display - Remarketing,2189.96,12159,392,29,12338.05,New Customer,Beverages,Iloilo City
+2026-06-17,Email Marketing,Email - Win-back Campaign,165.22,832,121,10,3822.9,New Customer,Snacks & Merienda,Metro Manila
+2026-01-01,Google Ads,Google Display - Remarketing,1212.98,7204,265,22,10382.46,New Customer,Snacks & Merienda,Metro Manila
+2026-03-21,Influencer Marketing,Influencer - Micro-Influencer Push,5856.1,66158,1136,26,11011.0,New Customer,Combo Meals,Metro Manila
+2026-02-06,Email Marketing,Email - Win-back Campaign,584.47,5067,711,39,10547.55,New Customer,Desserts,Cebu City
+2026-03-25,TikTok Ads,TikTok - Student Discount,2357.49,14288,411,9,2874.06,Returning Customer,Snacks & Merienda,Cebu City
+2026-02-17,TikTok Ads,TikTok - Student Discount,2685.74,29197,1109,21,7167.51,Returning Customer,Combo Meals,Metro Manila
+2026-03-28,Email Marketing,Email - Loyalty Rewards,454.35,2604,280,25,8729.25,New Customer,Combo Meals,Metro Manila
+2026-01-17,TikTok Ads,TikTok - Student Discount,946.35,4411,97,1,315.21,Returning Customer,Snacks & Merienda,Metro Manila
+2026-01-03,Google Ads,Google Search - Generic Food Terms,3195.72,16452,976,65,21134.75,Returning Customer,Desserts,Metro Manila
+2026-01-25, influencer marketing ,Influencer - Food Vlogger Bundle,4239.53,20940,515,15,6999.6,New Customer,Snacks & Merienda,Cavite
+2026-04-07, facebook ads ,FB - New Customer Promo,1961.19,9598,223,9,3130.02,Returning Customer,Beverages,Metro Manila
+2026-05-18,Email Marketing,Email - Win-back Campaign,296.27,1715,200,13,3740.23,Loyalty Member,Beverages,Cebu City
+2026-02-05,Influencer Marketing,Influencer - Food Vlogger Bundle,2596.79,16352,238,8,2570.56,Returning Customer,Desserts,Cebu City
+2026-02-27,TikTok Ads,TikTok - Student Discount,2656.17,22311,697,17,5290.06,Returning Customer,Beverages,Metro Manila
+2026-01-04,Email Marketing,Email - Win-back Campaign,183.86,902,129,9,3541.86,Returning Customer,Snacks & Merienda,Metro Manila
+2026-05-27,Influencer Marketing,Influencer - Food Vlogger Bundle,4154.31,19723,403,7,2875.74,Returning Customer,Snacks & Merienda,Metro Manila
+2026-03-02,Google Ads,Google Search - Brand Terms,1378.74,6408,256,11,5159.11,New Customer,Combo Meals,Metro Manila
+2026-05-02,Facebook Ads,FB - Weekend Flash Sale,1140.82,10092,281,8,3531.28,New Customer,Snacks & Merienda,Cebu City
+2026-01-02, influencer marketing ,Influencer - Micro-Influencer Push,4835.14,60260,1439,37,15891.5,Returning Customer,Snacks & Merienda,Metro Manila
+2026-04-03,Facebook Ads,FB - Weekend Flash Sale,2814.5,25558,597,18,6172.38,Returning Customer,Desserts,Cebu City
+2026-04-26,Google Ads,Google Display - Remarketing,3216.76,37516,2148,147,49634.55,Returning Customer,Desserts,Metro Manila
+2026-02-05,Google Ads,Google Display - Remarketing,2420.68,25211,1473,93,32666.25,New Customer,Desserts,Cebu City
+2026-04-22,Google Ads,Google Display - Remarketing,3772.46,23721,1163,82,38773.7,Returning Customer,Snacks & Merienda,Metro Manila
+2026-05-21,Google Ads,Google Search - Generic Food Terms,1908.47,12337,556,26,12696.32,New Customer,Desserts,Davao City
+2026-01-04,Google Ads,Google Display - Remarketing,2976.95,22969,972,80,24866.4,Returning Customer,Rice Meals,Metro Manila
+2026-05-01,Email Marketing,Email - Loyalty Rewards,315.76,1811,269,21,8137.08,Returning Customer,Rice Meals,Cebu City
+2026-06-10,Influencer Marketing,Influencer - Micro-Influencer Push,2649.8,23312,524,11,5075.07,New Customer,Snacks & Merienda,Davao City
+2026-03-13,TikTok Ads,TikTok - Viral Combo Meal,2477.34,26096,770,13,3475.42,Returning Customer,Rice Meals,Cavite
+2026-02-27,Email Marketing,Email - Win-back Campaign,237.35,2122,196,9,3109.14,New Customer,Rice Meals,Cebu City
+2026-01-04,Facebook Ads,FB - Retargeting Cart Abandoners,1050.41,11229,358,13,5423.73,Returning Customer,Desserts,Metro Manila
+2026-03-14,Google Ads,Google Search - Generic Food Terms,3612.8,16741,539,42,14826.0,Returning Customer,Combo Meals,Cebu City
+2026-06-12,Facebook Ads,FB - Weekend Flash Sale,1010.88,6358,103,3,1097.79,,Snacks & Merienda,Metro Manila
+2026-03-04,Facebook Ads,FB - New Customer Promo,2065.48,16851,388,10,3718.0,New Customer,Desserts,Metro Manila
+2026-05-09,Email Marketing,Email - Loyalty Rewards,585.18,3086,414,32,12013.44,Returning Customer,Snacks & Merienda,Cebu City
+2026-04-05,TikTok Ads,TikTok - Student Discount,940.88,7749,307,6,1838.16,Returning Customer,Desserts,Metro Manila
+2026-04-22,TikTok Ads,TikTok - Student Discount,1531.49,11721,340,4,1017.08,Loyalty Member,Combo Meals,Metro Manila
+2026-06-28,Influencer Marketing,Influencer - Food Vlogger Bundle,2322.47,10612,209,3,1118.85,New Customer,Combo Meals,Metro Manila
+2026-04-06,Google Ads,Google Search - Generic Food Terms,1229.14,7288,334,16,7284.0,New Customer,Snacks & Merienda,Metro Manila
+2026-03-23,Facebook Ads,FB - Retargeting Cart Abandoners,2108.72,25091,692,30,12019.8,New Customer,Rice Meals,Cebu City
+2026-06-08,TikTok Ads,TikTok - Student Discount,1814.57,9622,284,5,1387.4,New Customer,Desserts,Iloilo City
+2026-01-12,Facebook Ads,FB - Retargeting Cart Abandoners,1365.67,11634,392,15,5753.25,New Customer,Snacks & Merienda,Metro Manila
+2026-06-26,Influencer Marketing,Influencer - Food Vlogger Bundle,5758.85,54795,1302,33,11331.21,Returning Customer,Beverages,Davao City
+2026-03-03,TikTok Ads,TikTok - Viral Combo Meal,1571.81,12243,424,9,2591.01,New Customer,Beverages,Metro Manila
+2026-04-25,Facebook Ads,FB - Retargeting Cart Abandoners,3009.75,18141,505,10,4379.4,Returning Customer,Beverages,Metro Manila
+2026-06-18,TikTok Ads,TikTok - Viral Combo Meal,1507.89,10902,362,6,1564.8,New Customer,Rice Meals,Iloilo City
+2026-04-05,Google Ads,Google Search - Generic Food Terms,1767.9,16951,586,45,14178.15,Loyalty Member,Combo Meals,Metro Manila
+2026-03-21,Email Marketing,Email - Win-back Campaign,333.73,3351,490,31,10503.42,New Customer,Desserts,Metro Manila
+2026-03-27,TikTok Ads,TikTok - Student Discount,2677.21,12427,340,9,3138.12,New Customer,Rice Meals,Metro Manila
+2026-02-15,Facebook Ads,FB - New Customer Promo,2624.19,17314,534,26,10532.86,Returning Customer,Beverages,Cebu City
+2026-01-26,TikTok Ads,TikTok - Viral Combo Meal,2495.68,21737,538,10,2875.0,New Customer,Snacks & Merienda,Iloilo City
+2026-01-07,Email Marketing,Email - Win-back Campaign,459.37,2303,265,16,6484.96,New Customer,Combo Meals,Davao City
+2026-01-07,TikTok Ads,TikTok - Student Discount,2731.16,16954,568,14,3208.1,Returning Customer,Desserts,Iloilo City
+2026-02-28,TikTok Ads,TikTok - Student Discount,1315.03,8869,256,3,794.25,Returning Customer,Beverages,Cebu City
+2026-01-26,Influencer Marketing,Influencer - Food Vlogger Bundle,5485.29,49324,981,22,7703.3,New Customer,Beverages,Metro Manila
+2026-06-08,Influencer Marketing,Influencer - Micro-Influencer Push,2845.67,14119,329,8,2467.04,,Beverages,Iloilo City
+2026-03-08,Email Marketing,Email - Loyalty Rewards,362.16,2172,317,21,7509.81,Returning Customer,Combo Meals,Iloilo City
+2026-05-21,Google Ads,Google Search - Generic Food Terms,1908.47,12337,556,26,12696.32,New Customer,Desserts,Davao City
+2026-06-08,Email Marketing,Email - Loyalty Rewards,483.56,5877,697,55,20636.0,New Customer,Snacks & Merienda,Metro Manila
+2026-01-01,Facebook Ads,FB - New Customer Promo,1052.98,9353,252,9,3615.48,Returning Customer,Combo Meals,Metro Manila
+2026-01-03,TikTok Ads,TikTok - Viral Combo Meal,1574.89,7851,265,2,759.78,Returning Customer,Rice Meals,Iloilo City
+2026-01-17,TikTok Ads,TikTok - Student Discount,946.35,4411,97,1,315.21,Returning Customer,Snacks & Merienda,Metro Manila
+2026-03-09,Facebook Ads,FB - Weekend Flash Sale,1921.82,13024,318,10,3045.9,New Customer,Desserts,Cebu City
+2026-02-08,Influencer Marketing,Influencer - Micro-Influencer Push,5695.64,29930,579,16,7488.96,New Customer,Desserts,Metro Manila
+2026-03-28,Google Ads,Google Search - Generic Food Terms,1985.7,11385,523,45,19141.2,Loyalty Member,Combo Meals,Iloilo City
+2026-05-20,Google Ads,Google Display - Remarketing,1431.01,7133,282,25,9226.75,New Customer,Beverages,Cebu City
+2026-01-26,Influencer Marketing,Influencer - Food Vlogger Bundle,5485.29,49324,981,22,7703.3,New Customer,Beverages,Metro Manila
+2026-05-25, tiktok ads ,TikTok - Student Discount,1487.16,17225,366,7,1946.0,New Customer,Combo Meals,Cebu City
+2026-02-20,Influencer Marketing,Influencer - Food Vlogger Bundle,2902.75,18952,317,7,3183.81,Loyalty Member,Beverages,Cebu City
+2026-04-04,Google Ads,Google Search - Brand Terms,1023.19,5543,195,11,4848.03,Returning Customer,Beverages,Metro Manila
+2026-01-20,Influencer Marketing,Influencer - Micro-Influencer Push,3738.26,20540,302,8,3136.48,New Customer,Desserts,Metro Manila
