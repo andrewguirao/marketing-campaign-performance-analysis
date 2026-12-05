@@ -48,4 +48,4 @@ profit. Impact estimates are directional and should be validated by a
 Excel (SUMIFS, pivot tables), Power BI
 
 ## Author
-[Andrew Mark Guirao] | [[LinkedIn](https://www.linkedin.com/in/andrew-mark-guirao-aa9389381/)] | [guirao.andrew@gmail.com]
+Andrew Mark Guirao | [LinkedIn](https://www.linkedin.com/in/andrew-mark-guirao-aa9389381/) | [Email](guirao.andrew@gmail.com)
